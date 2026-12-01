@@ -21,6 +21,9 @@ A wearable assistive communication system built on a **Raspberry Pi 5** that tra
 ### Operational Flowchart
 ![Operational Flowchart](images/Glove_Flowchart.png)
 
+### 25 Supported Hand Poses Reference Chart
+![25 Smart Glove Hand Poses](images/Hand_Poses_Chart.png)
+
 ---
 
 ## Hardware Components
@@ -33,7 +36,7 @@ A wearable assistive communication system built on a **Raspberry Pi 5** that tra
 ---
 
 ## Repository Structure
-* `images/` — Hardware prototype photo (`Glove.jpeg`), system block diagram (`Block_diagram.png`), and software flowchart (`Glove_Flowchart.png`).
+* `images/` — Hardware prototype photo (`Glove.jpeg`), system block diagram (`Block_diagram.png`), software flowchart (`Glove_Flowchart.png`), and 25 hand poses reference chart (`Hand_Poses_Chart.png`).
 * `rpi_final.py` / `raspi_test.py` / `Main_testing.py` — Raspberry Pi hardware interfacing and real-time gesture classification scripts.
 * `recod_samples.py` — Data logging script for capturing 5-channel MCP3008 flex sensor voltages into CSV datasets.
 * `train.py` / `train_ann.py` / `Training_code.py` — Model training and evaluation pipelines for Random Forest and Multi-Layer Perceptron (ANN) classifiers.
